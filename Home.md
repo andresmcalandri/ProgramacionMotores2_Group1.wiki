@@ -1,5 +1,7 @@
 Welcome to the ProgramacionMotores2_Group1 wiki!
 
+Si quiere usar el Asset siga las [Instrucciones de Implementación.](https://github.com/andresmcalandri/ProgramacionMotores2_Group1/wiki/Instrucciones-de-uso-(Spanish))
+
 El editor esta accesible a traves de la barra de herramientas en DialogueEditor/Editor
 
 La ventanita de dialogo se llama DialogueItemWindow
